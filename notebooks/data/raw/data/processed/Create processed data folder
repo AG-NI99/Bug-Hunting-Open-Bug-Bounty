@@ -1,0 +1,22 @@
+
+# Vulnerability Reports
+
+This folder contains documented security findings from authorized testing.
+
+## Report Structure
+
+Each verified finding should include:
+
+- Finding title
+- Affected component or endpoint
+- Vulnerability category
+- Severity and impact
+- Testing methodology
+- Sanitized evidence
+- Reproduction steps
+- Recommended remediation
+- Verification status
+
+## Important
+
+Only verified findings will be reported. If a vulnerability is not identified, it will not be presented as a discovery.
